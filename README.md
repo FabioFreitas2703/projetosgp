@@ -1,4 +1,4 @@
-# Projeto de uma app SGP
+# Projeto de um app SGP
 
 Um projeto criado ao longo do curso de full stack <br>
 na estituiçao de ensino 
